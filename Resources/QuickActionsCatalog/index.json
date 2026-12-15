@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "MenuCue Official",
-  "updatedAt": "2026-09-12",
+  "updatedAt": "2026-12-14",
   "packages": [
     {
       "id": "com.walkerfirmin.menucue.quickaction.copy-path",
@@ -60,14 +60,14 @@
       "path": "packages/de-quarantine"
     },
     {
-      "id": "io.menucue.quickaction.open-in-cursor",
-      "name": "Open in Cursor",
-      "summary": "Open file or directory in Cursor",
+      "id": "io.menucue.quickaction.open-in-grok-build",
+      "name": "Open in Grok Build",
+      "summary": "Open a file or directory in Grok Build",
       "version": "1.0.0",
       "tags": [
         "finder"
       ],
-      "path": "packages/open-in-cursor"
+      "path": "packages/open-in-grok-build"
     },
     {
       "id": "io.menucue.quickaction.open-in-vs-code",

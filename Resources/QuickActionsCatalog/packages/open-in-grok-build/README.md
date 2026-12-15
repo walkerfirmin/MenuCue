@@ -1,11 +1,11 @@
-# Open in Cursor
+# Open in Grok Build
 
-Open file or directory in Cursor
+Open a file or directory in Grok Build (classic editor)
 
 ## Dependencies
 
 ```bash
-brew install cursor
+brew install grok-build-app
 ```
 
 MenuCue can run this for you when you install the Quick Action (after confirmation).
@@ -14,4 +14,4 @@ MenuCue can run this for you when you install the Quick Action (after confirmati
 
 1. Install any dependencies listed above (if any).
 2. Select matching items in Finder.
-3. Right-click → Quick Actions → **Open in Cursor**, or run it from MenuCue’s palette under Services.
+3. Right-click → Quick Actions → **Open in Grok Build**, or run it from MenuCue’s palette under Services.

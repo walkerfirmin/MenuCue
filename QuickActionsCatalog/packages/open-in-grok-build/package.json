@@ -1,0 +1,20 @@
+{
+  "id": "io.menucue.quickaction.open-in-grok-build",
+  "name": "Open in Grok Build",
+  "version": "1.0.0",
+  "author": "MenuCue",
+  "readme": "README.md",
+  "workflow": "Open in Grok Build.workflow",
+  "workflowZip": "workflow.zip",
+  "servicesReceives": [
+    "files",
+    "folders"
+  ],
+  "dependencies": {
+    "brew": [
+      "grok-build-app"
+    ]
+  },
+  "minMacOS": "13.0",
+  "checksum": "sha256:6152909491ae13256f0c482f55e1323d8f9162fb13e1d1f42aba4a5694ac7c4f"
+}

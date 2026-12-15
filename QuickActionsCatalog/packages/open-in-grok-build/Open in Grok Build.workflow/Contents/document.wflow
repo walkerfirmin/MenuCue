@@ -62,19 +62,19 @@
 					<string>#!/bin/bash
 FILE="$1"
 
-CURSOR_BIN=""
-if [ -x "/Applications/Cursor.app/Contents/Resources/app/bin/cursor" ]; then
-  CURSOR_BIN="/Applications/Cursor.app/Contents/Resources/app/bin/cursor"
-elif command -v cursor &gt;/dev/null 2&gt;&amp;1; then
-  CURSOR_BIN="$(command -v cursor)"
+GROK_BIN=""
+if [ -x "/Applications/Grok Build.app/Contents/Resources/app/bin/grok-build" ]; then
+  GROK_BIN="/Applications/Grok Build.app/Contents/Resources/app/bin/grok-build"
+elif command -v grok-build &gt;/dev/null 2&gt;&amp;1; then
+  GROK_BIN="$(command -v grok-build)"
 fi
 
-if [ -z "$CURSOR_BIN" ]; then
-  osascript -e 'display notification "Cursor not found. Is it installed?" with title "Open in Cursor"'
+if [ -z "$GROK_BIN" ]; then
+  osascript -e 'display notification "Grok Build not found. Is it installed?" with title "Open in Grok Build"'
   exit 1
 fi
 
-"$CURSOR_BIN" --classic "$FILE"</string>
+"$GROK_BIN" --classic "$FILE"</string>
 					<key>CheckedForUserDefaultShell</key>
 					<true/>
 					<key>inputMethod</key>
